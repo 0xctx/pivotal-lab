@@ -1,0 +1,69 @@
+{
+ "jobs": {
+  "bench": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "gpu-deploy": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "scout": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "site": {
+   "every": null,
+   "kind": "script",
+   "last_end": "2026-12-18T22:05:18Z",
+   "last_start": "2026-12-18T22:04:57Z",
+   "last_status": "ok",
+   "next_try": null,
+   "reason": "",
+   "waiting": {}
+  }
+ },
+ "runs": [
+  {
+   "emitted": 0,
+   "end": "2026-12-18T22:05:02Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "site",
+   "leg": "site-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "50397968861",
+   "start": "2026-12-18T22:04:57Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  }
+ ],
+ "schema": 1,
+ "updated": "2026-12-18T22:05:18Z"
+}

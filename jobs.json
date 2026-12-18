@@ -1,0 +1,40 @@
+{
+ "bench": {
+  "missing": [
+   "GEMINI_API_KEY",
+   "MODAL_PROXY_KEY (for gpu on modal)",
+   "MODAL_PROXY_SECRET (for gpu on modal)",
+   "KAGGLE_API_TOKEN (for gpu on kaggle)",
+   "NGROK_AUTHTOKEN (for gpu on kaggle)",
+   "GPU_ENDPOINT_KEY (for gpu on kaggle)"
+  ]
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-18T22:05:18Z",
+  "last_status": "ok"
+ },
+ "gpu-deploy": {
+  "missing": [
+   "MODAL_TOKEN_ID",
+   "MODAL_TOKEN_SECRET"
+  ]
+ },
+ "scout": {
+  "missing": []
+ },
+ "site": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-18T22:05:18Z",
+  "last_start": "2026-12-18T22:04:57Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50397968861",
+  "waiting": {}
+ }
+}

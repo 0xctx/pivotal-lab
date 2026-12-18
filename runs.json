@@ -1,0 +1,23 @@
+[
+{
+"leg": "site-1",
+"job": "site",
+"status": "ok",
+"start": "2026-12-18T22:04:57Z",
+"end": "2026-12-18T22:05:02Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "50397968861",
+"reason": "",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
+}
+]
