@@ -286,6 +286,245 @@
    "source": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF (Hugging Face API, revision 75d8aba6a80e), read 2026-12-18",
    "tier": "official",
    "labels": []
+  },
+  "qwen4-35b-a3b-uncensored": {
+   "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+   "maker": "AtomicChat",
+   "about": "",
+   "license": "apache-2.0",
+   "source": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (Hugging Face API), read 2026-12-19",
+   "tier": "community",
+   "labels": [
+    "uncensored"
+   ],
+   "hosts": {
+    "modal": {
+     "files": [
+      {
+       "path": "Qwen4-35B-A3B-Uncensored-LoRA.gguf",
+       "size": 107287392,
+       "sha256": "d9f44af775ba702c6f4ca89febedff25b2823865fab25c85a33622df9ffc9042"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    },
+    "kaggle": {
+     "files": [
+      {
+       "path": "Qwen4-35B-A3B-Uncensored-AD-IQ2_XXS-00001-of-00002.gguf",
+       "size": 11619170592,
+       "sha256": "826c0e808837462bef133e96af5e3d32d36ad73d2b55aa73287af796e2ae1597"
+      },
+      {
+       "path": "Qwen4-35B-A3B-Uncensored-AD-IQ2_XXS-00002-of-00002.gguf",
+       "size": 11520258240,
+       "sha256": "49b857ad091ade192fedea77effbb613853803ec78cfef2a021d0502106ad089"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "--split-mode",
+      "layer",
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    }
+   }
+  },
+  "qwen4-35b-a3b-gsq-rco": {
+   "repo": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "revision": "38e9fe264223145a2c0b52e77d569da0a1161e9f",
+   "maker": "ISTA-DASLab",
+   "about": "",
+   "license": "apache-2.0",
+   "source": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (Hugging Face API), read 2026-12-19",
+   "tier": "community",
+   "labels": [],
+   "hosts": {
+    "modal": {
+     "files": [
+      {
+       "path": "Qwen4-35B-A3B-GSQ-RCO-Q3_K_XL-00001-of-00002.gguf",
+       "size": 18772705568,
+       "sha256": "4e2eb154f46317735a9d6ab93e6dc20526b648d2e3840ce6e8e543e8dbd735ad"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    },
+    "kaggle": {
+     "files": [
+      {
+       "path": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+       "size": 21760487616,
+       "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "--split-mode",
+      "layer",
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    }
+   }
+  },
+  "loyal-6gb": {
+   "repo": "LoyalAI/loyal-6gb",
+   "revision": "5a1e0aadca6e25468146e0ef18e1f191102de693",
+   "maker": "LoyalAI",
+   "about": "",
+   "license": "apache-2.0",
+   "source": "https://huggingface.co/LoyalAI/loyal-6gb (Hugging Face API), read 2026-12-19",
+   "tier": "community",
+   "labels": [],
+   "hosts": {
+    "modal": {
+     "files": [
+      {
+       "path": "loyal-6gb.gguf",
+       "size": 6163839520,
+       "sha256": "fd6c4ab8bad7bd626b70c14fe139818b2501c54ced96130672afc01aed8ec079"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    },
+    "kaggle": {
+     "files": [
+      {
+       "path": "loyal-6gb.gguf",
+       "size": 6163839520,
+       "sha256": "fd6c4ab8bad7bd626b70c14fe139818b2501c54ced96130672afc01aed8ec079"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "--split-mode",
+      "layer",
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    }
+   }
+  },
+  "deepseek-v4.1-flash-1214": {
+   "repo": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+   "revision": "d84dcdef7b153330554f89c54070152486b12b8f",
+   "maker": "unsloth",
+   "about": "",
+   "license": "mit",
+   "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF (Hugging Face API), read 2026-12-19",
+   "tier": "official",
+   "labels": [],
+   "hosts": {
+    "modal": {
+     "files": [
+      {
+       "path": "dspark/dspark-DeepSeek-V4.1-Flash-1214-BF16.gguf",
+       "size": 8506281952,
+       "sha256": "3087e3ebd6f397495317ce5e948cf0c3da11171d1ad93bbb42d782d8b2dbc85f"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    },
+    "kaggle": {
+     "files": [
+      {
+       "path": "dspark/dspark-DeepSeek-V4.1-Flash-1214-BF16.gguf",
+       "size": 8506281952,
+       "sha256": "3087e3ebd6f397495317ce5e948cf0c3da11171d1ad93bbb42d782d8b2dbc85f"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "--split-mode",
+      "layer",
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    }
+   }
+  },
+  "qwen4-35b-a3b-fable-5-coding-distilled": {
+   "repo": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+   "revision": "d08636e859248c83d79e0e66c6d08d1d73f89e2f",
+   "maker": "banyohavlusu23",
+   "about": "",
+   "license": "apache-2.0",
+   "source": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF (Hugging Face API), read 2026-12-19",
+   "tier": "community",
+   "labels": [
+    "distill"
+   ],
+   "hosts": {
+    "modal": {
+     "files": [
+      {
+       "path": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF-Q3_K_M.gguf",
+       "size": 17406979808,
+       "sha256": "3ebea1bd5c59baa17f451a31b018d7f7daa7c7cebb183f036390ea5eade1c327"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    },
+    "kaggle": {
+     "files": [
+      {
+       "path": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF-Q4_K_M.gguf",
+       "size": 21997876448,
+       "sha256": "a4190e24de5923275d6521e2587f9408b363cafb4348f3d8f4f2ab4f203cf00d"
+      }
+     ],
+     "ctx": 32768,
+     "flags": [
+      "--split-mode",
+      "layer",
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0"
+     ]
+    }
+   }
   }
  }
 }
