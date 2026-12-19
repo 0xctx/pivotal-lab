@@ -1,5 +1,10 @@
 {
  "bench": {
+  "every": "7d",
+  "kind": "script",
+  "last_end": "2026-12-19T01:22:12Z",
+  "last_start": "2026-12-19T01:21:46Z",
+  "last_status": "needs-setup",
   "missing": [
    "GEMINI_API_KEY",
    "MODAL_PROXY_KEY (for gpu on modal)",
@@ -7,7 +12,10 @@
    "KAGGLE_API_TOKEN (for gpu on kaggle)",
    "NGROK_AUTHTOKEN (for gpu on kaggle)",
    "GPU_ENDPOINT_KEY (for gpu on kaggle)"
-  ]
+  ],
+  "reason": "add the secret GEMINI_API_KEY, MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (f",
+  "run": "50424633173",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
@@ -21,7 +29,18 @@
   ]
  },
  "scout": {
-  "missing": []
+  "defer_since": null,
+  "defers": 0,
+  "every": "7d",
+  "kind": "script",
+  "last_end": "2026-12-19T01:22:12Z",
+  "last_start": "2026-12-19T01:21:49Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50424633173",
+  "waiting": {}
  },
  "site": {
   "defer_since": null,

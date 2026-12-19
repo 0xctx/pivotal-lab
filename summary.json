@@ -1,14 +1,14 @@
 {
  "jobs": {
   "bench": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "7d",
+   "kind": "script",
+   "last_end": "2026-12-19T01:22:12Z",
+   "last_start": "2026-12-19T01:21:46Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret GEMINI_API_KEY, MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (f",
+   "waiting": {}
   },
   "gpu-deploy": {
    "every": null,
@@ -21,14 +21,14 @@
    "waiting": null
   },
   "scout": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "7d",
+   "kind": "script",
+   "last_end": "2026-12-19T01:22:12Z",
+   "last_start": "2026-12-19T01:21:49Z",
+   "last_status": "ok",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "",
+   "waiting": {}
   },
   "site": {
    "every": null,
@@ -62,8 +62,50 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-19T01:21:54Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "scout",
+   "leg": "scout-1",
+   "merged": null,
+   "model": null,
+   "pr": 2,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "50424633173",
+   "start": "2026-12-19T01:21:49Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-19T01:21:46Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "bench",
+   "leg": "bench-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret GEMINI_API_KEY, MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (f",
+   "review": null,
+   "rounds": null,
+   "run": "50424633173",
+   "start": "2026-12-19T01:21:46Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-18T22:05:18Z"
+ "updated": "2026-12-19T01:22:12Z"
 }
