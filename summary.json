@@ -3,8 +3,8 @@
   "bench": {
    "every": "7d",
    "kind": "script",
-   "last_end": "2026-12-19T01:22:12Z",
-   "last_start": "2026-12-19T01:21:46Z",
+   "last_end": "2026-12-26T05:59:07Z",
+   "last_start": "2026-12-26T05:58:44Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret GEMINI_API_KEY, MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (f",
@@ -23,8 +23,8 @@
   "scout": {
    "every": "7d",
    "kind": "script",
-   "last_end": "2026-12-19T01:22:12Z",
-   "last_start": "2026-12-19T01:21:49Z",
+   "last_end": "2026-12-26T05:59:07Z",
+   "last_start": "2026-12-26T05:58:41Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
@@ -104,8 +104,50 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-26T05:58:49Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "scout",
+   "leg": "scout-1",
+   "merged": null,
+   "model": null,
+   "pr": 2,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51906088230",
+   "start": "2026-12-26T05:58:41Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-26T05:58:44Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "bench",
+   "leg": "bench-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret GEMINI_API_KEY, MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (f",
+   "review": null,
+   "rounds": null,
+   "run": "51906088230",
+   "start": "2026-12-26T05:58:44Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-19T01:22:12Z"
+ "updated": "2026-12-26T05:59:07Z"
 }
